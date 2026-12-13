@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f5">
+<title>100 Reasons Why I Love You, Dinuli ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600;1,700&family=Poppins:wght@400;500;600;700&family=Noto+Sans+Sinhala:wght@400;500;600;700&display=swap');
+:root{--pink:#ff5f91;--deep:#d93670;--pale:#fff0f5;--ink:#593044}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:'Poppins',sans-serif;color:var(--ink);background:radial-gradient(circle at top left,#ffe1ec,transparent 40%),linear-gradient(135deg,#fff7fa,#ffe8f0);display:flex;align-items:center;justify-content:center;padding:22px;overflow-x:hidden}
+.wrap{width:min(100%,540px);text-align:center;position:relative}
+.badge{display:inline-block;background:#fff;border:1px solid #ffd0df;border-radius:999px;padding:8px 17px;color:var(--deep);font-size:12px;margin-bottom:14px;box-shadow:0 5px 18px #d9367010;letter-spacing:.3px}
+h1{font-size:clamp(25px,6vw,35px);line-height:1.35;margin:0 0 10px;color:#b92f64}
+.sub{font-size:14px;line-height:1.8;color:#8c6375;margin:0 auto 22px;max-width:410px}
+.card{background:#ffffffdf;border:1px solid #ffd3e1;border-radius:28px;padding:30px 22px 27px;box-shadow:0 18px 55px #b92f6418;min-height:280px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.card:before,.card:after{content:"♡";position:absolute;color:#ffe0eb;font-size:70px;line-height:1}
+.card:before{top:7px;left:15px;transform:rotate(-18deg)}.card:after{bottom:0;right:15px;transform:rotate(15deg)}
+.number{font-size:12px;color:#cf6c91;margin-bottom:15px;letter-spacing:1px}
+.heart{font-size:43px;margin-bottom:15px;animation:pulse 1.6s infinite}
+.reason{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(23px,6vw,30px);line-height:1.55;font-weight:700;max-width:410px;z-index:1;color:#a93666;letter-spacing:.15px}
+@keyframes pulse{50%{transform:scale(1.14)}}
+.progress{height:7px;background:#ffe2ec;border-radius:99px;margin:20px 2px 8px;overflow:hidden}
+.bar{height:100%;width:1%;background:linear-gradient(90deg,#ff9fbd,#e84780);border-radius:99px;transition:width .35s}
+.count{font-size:12px;color:#a66b82;margin-bottom:16px}
+.controls{display:flex;gap:10px;justify-content:center}
+button{font-family:inherit;border:0;border-radius:999px;padding:12px 19px;font-size:13px;cursor:pointer;transition:transform .15s,opacity .15s}
+button:active{transform:scale(.96)}
+.primary{background:linear-gradient(135deg,#ff79a4,#e84780);color:white;box-shadow:0 8px 20px #e8478030}
+.secondary{background:white;color:#c54a78;border:1px solid #ffd0df}
+button:disabled{opacity:.35;cursor:not-allowed}
+.hint{font-size:11px;color:#b17b91;margin-top:16px;line-height:1.8}
+.end{display:none;background:#fff;border:1px solid #ffd3e1;border-radius:28px;padding:28px 23px;box-shadow:0 18px 55px #b92f6418}
+.end h2{color:#c73570;font-size:24px;line-height:1.6;margin-top:0}
+.end p{line-height:2;font-size:15px}
+.sinhala{font-family:'Noto Sans Sinhala',sans-serif}
+.lyrics{font-family:'Noto Sans Sinhala',sans-serif;color:#c73570;font-weight:600;line-height:2.2!important;background:#fff4f8;border-radius:18px;padding:15px 10px;margin:20px 0}
+.signature{color:#c73570;font-weight:700;margin-top:20px}
+.float{position:fixed;pointer-events:none;bottom:-30px;opacity:.6;animation:rise 7s linear infinite;color:#ff80a8}
+@keyframes rise{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+@media(max-width:380px){.card{padding:22px 15px;min-height:260px}.controls button{padding:11px 14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="badge">A LITTLE GIFT, WITH A LOT OF LOVE 💗</div>
+  <h1>100 Reasons<br>Why I Love You, Dinuli</h1>
+  <p class="sub">Every little reason is just for you. Open them one by one… 🥺</p>
+
+  <section class="card" id="card">
+    <div class="number" id="number">REASON 01 / 100</div>
+    <div class="heart">💗</div>
+    <div class="reason" id="reason"></div>
+  </section>
+
+  <div class="progress"><div class="bar" id="bar"></div></div>
+  <div class="count" id="count">1 of 100</div>
+  <div class="controls">
+    <button class="secondary" id="prev" disabled>← Previous</button>
+    <button class="primary" id="next">Next reason 💕</button>
+  </div>
+  <p class="hint">Every reason is a little piece of my love for you. ♡</p>
+
+  <section class="end" id="end">
+    <div class="heart">💞</div>
+    <h2 class="sinhala">TO MY LOVE, ❤️</h2>
+    <p class="sinhala">මේ හේතු 100ටත් වඩා මම ඔයාට ආදරෙයි. ඔයා වගේ කෙනෙක්ට ආදරේ කරන්න ලැබුණු එකට මම ගොඩක් සතුටු වෙනවා 🥹</p>
+    <p class="sinhala">මගේ ජීවිතේ ලස්සනම මතක ගොඩක් ඔයා එක්ක එකතු කරගන්න මට ඕනේ ඒවගේම ඔයාගේ මූණේ හිනාව හැමදාමත් දකින්න ඕනේ මට 🥺💗</p>
+    <p class="lyrics">"තව සහස් කලක් මේ දුර යන්න<br>
+    සිත් අහස් ගැබේ තරුවක් වෙන්න<br>
+    ඔබ මා ලද පින් ඇතිය සිතන්න<br>
+    අපේ සෙනෙහස පර මලක් නොවන්න..." ❤️</p>
+    <p class="sinhala">අද වගේම හෙටත්, තව අවුරුදු ගාණක් ගියත් අපේ ආදරේ මේ විදියටම තියෙයි.❤️</p>
+    <p class="sinhala"><strong>අදත්, හෙටත්, හැමදාමත් මගේ ආදරේ ඔයාට විතරයි.</strong></p>
+    <div class="signature">I LOVE YOU DINULI! ❤️♾️</div>
+    <button class="secondary" id="again" style="margin-top:18px">Read Again ↻</button>
+  </section>
+</div>
+
+<script>
+const reasons = [
+  "Your smile makes my whole day brighter.",
+  "Every moment I spend talking to you feels special.",
+  "Hearing your voice brings peace to my heart.",
+  "You have brought so much beauty into my life.",
+  "Even the smallest things about you mean so much to me.",
+  "Time flies whenever I am with you.",
+  "You bring happiness into my heart.",
+  "Your happiness makes me happy too.",
+  "I always want to be there for you when things get hard.",
+  "You make me feel free to be myself.",
+  "I can never forget the beauty in your eyes.",
+  "I would do so much just to see you smile.",
+  "Even our little memories feel like treasures to me.",
+  "You are the most beautiful part of my day.",
+  "Even a small message from you can make me smile.",
+  "Your kind heart means so much to me.",
+  "Even being quiet together feels beautiful.",
+  "You give my heart hope.",
+  "Your little jokes always make me laugh.",
+  "The way you express your love is special to me.",
+  "I love how simple and genuine you are.",
+  "Your good heart always gives me another reason to admire you.",
+  "I love dreaming about our future together.",
+  "Even seeing your name makes me smile.",
+  "You have the most special place in my heart.",
+  "I love doing little things just to make you happy.",
+  "You showed me the beautiful meaning of love.",
+  "Your strength makes me proud of you.",
+  "You make ordinary days feel special.",
+  "You are the sweetest surprise life has ever given me.",
+  "Even your smallest acts of attention mean a lot to me.",
+  "I feel like I can talk to you about anything.",
+  "You bring peace to my heart.",
+  "Your achievements make me genuinely happy.",
+  "I want to support you in reaching your dreams.",
+  "You inspire me to become a better person.",
+  "Even your little moments of anger are dear to me.",
+  "There are so many reasons to laugh with you.",
+  "You give me something beautiful to look forward to every day.",
+  "Your memories stay in my heart in the loveliest way.",
+  "You remind me how precious trust is.",
+  "I love listening to your thoughts and ideas.",
+  "I want to celebrate even your smallest victories.",
+  "I love discovering and learning new things with you.",
+  "You bring warmth to my heart.",
+  "Even your simplest words can make me so happy.",
+  "When you are near, I never feel alone.",
+  "You are part of some of the loveliest memories of my life.",
+  "Even planning a little surprise for you makes me happy.",
+  "I never get tired of seeing your smile.",
+  "You remind me that love is something worth protecting.",
+  "Your beautiful qualities inspire me.",
+  "I want to travel with you and discover new places.",
+  "Your happy voice is my favourite kind of music.",
+  "You teach me to find beauty in the little things.",
+  "I want to protect your heart and never take it for granted.",
+  "You are both my love and my best friend.",
+  "I dream of making countless new memories with you.",
+  "I always want to ask how your day has been.",
+  "You are my own little world of happiness.",
+  "Your love gives me strength.",
+  "I love hearing about your dreams.",
+  "Every moment with you is precious to me.",
+  "You fill my life with meaningful memories.",
+  "Even your little habits have become dear to me.",
+  "I want to see you receive all the good things you deserve.",
+  "Even watching the rain with you would feel magical.",
+  "Your name brings a feeling to my heart that no other name can.",
+  "You remind me to love with patience.",
+  "I love sharing even the tiniest secrets with you.",
+  "I want to be part of your happiest days.",
+  "When you feel sad, I wish I could always bring you a smile.",
+  "You are like the most beautiful song in my heart.",
+  "Talking about our future together makes me happy.",
+  "You have made love feel even more beautiful in my life.",
+  "Your honesty means so much to me.",
+  "I notice and appreciate every little way you care.",
+  "I want to take photos with you and collect memories together.",
+  "You are someone I fall in love with all over again.",
+  "I would gladly make time for your happiness.",
+  "You are my favourite thought.",
+  "Even an ordinary day with you feels like a gift.",
+  "I want to understand and love you, including your imperfections.",
+  "I genuinely want to listen to you.",
+  "The way you love me reaches my heart.",
+  "I want to be someone who supports you through life's journey.",
+  "Your little victories make me proud.",
+  "I love having hopes and dreams about tomorrow with you.",
+  "You bring the most beautiful feelings into my heart.",
+  "I will never run out of loving words to tell you.",
+  "You make me feel valued.",
+  "Moments spent laughing with you stay in my heart for a long time.",
+  "I dream of holding your hand and walking through life together.",
+  "I want to be one of the reasons behind your happiness.",
+  "You are the one my heart has chosen.",
+  "Your dreams matter to me just as much as you do.",
+  "I want to make hundreds of beautiful memories with you.",
+  "You are one of the most precious gifts life has given me.",
+  "You make both my today and my tomorrow brighter.",
+  "Even a hundred reasons could never be enough to explain why I love you."
+];
+let index = 0;
+const reason = document.getElementById('reason');
+const number = document.getElementById('number');
+const bar = document.getElementById('bar');
+const count = document.getElementById('count');
+const prev = document.getElementById('prev');
+const next = document.getElementById('next');
+const card = document.getElementById('card');
+const end = document.getElementById('end');
+const progress = document.querySelector('.progress');
+const controls = document.querySelector('.controls');
+const hint = document.querySelector('.hint');
+
+function showReason() {
+  reason.textContent = reasons[index];
+  number.textContent = `REASON ${String(index + 1).padStart(2, '0')} / 100`;
+  count.textContent = `${index + 1} of 100`;
+  bar.style.width = `${index + 1}%`;
+  prev.disabled = index === 0;
+  next.textContent = index === 99 ? 'Open your final message ❤️' : 'Next reason 💕';
+}
+
+next.addEventListener('click', () => {
+  if (index < 99) {
+    index++;
+    showReason();
+  } else {
+    card.style.display = 'none';
+    progress.style.display = 'none';
+    count.style.display = 'none';
+    controls.style.display = 'none';
+    hint.style.display = 'none';
+    end.style.display = 'block';
+  }
+});
+prev.addEventListener('click', () => {
+  if (index > 0) {
+    index--;
+    showReason();
+  }
+});
+document.getElementById('again').addEventListener('click', () => {
+  index = 0;
+  showReason();
+  card.style.display = 'flex';
+  progress.style.display = 'block';
+  count.style.display = 'block';
+  controls.style.display = 'flex';
+  hint.style.display = 'block';
+  end.style.display = 'none';
+});
+showReason();
+
+for (let i = 0; i < 9; i++) {
+  const s = document.createElement('span');
+  s.className = 'float';
+  s.textContent = ['♡', '♥', '💗'][i % 3];
+  s.style.left = (Math.random() * 100) + '%';
+  s.style.animationDelay = (Math.random() * 7) + 's';
+  s.style.fontSize = (14 + Math.random() * 20) + 'px';
+  document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
