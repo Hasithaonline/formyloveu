@@ -4,9 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#f4efff">
-<title>A Surprise For My Love..(D) ❤️</title>
+<title>A Surprise For Dinuli ❤️</title>
 <style>
-
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600;1,700&family=Poppins:wght@400;500;600;700&family=Noto+Sans+Sinhala:wght@400;500;600;700&display=swap');
 :root{--pink:#9b72e8;--deep:#7542c8;--pale:#f4efff;--ink:#392653}
 *{box-sizing:border-box}
@@ -70,39 +69,34 @@ button:disabled{opacity:.35;cursor:not-allowed}
 .music-toggle.playing{background:linear-gradient(135deg,#a783ed,#8052d6);color:#fff;border-color:transparent}
 
 
-/* Our story photo gallery */
-.story-gallery{margin:26px 0 32px;padding:23px 15px 20px;border:1px solid #d9c8ff;border-radius:28px;background:linear-gradient(145deg,#fffdfd 0%,#f2eaff 100%);box-shadow:0 16px 42px #6335a818;position:relative;overflow:hidden}
-.story-gallery:before{content:"♡";position:absolute;right:13px;top:-24px;font-family:Georgia,serif;font-size:112px;color:#e7dcff;transform:rotate(14deg);pointer-events:none}
+
+/* Our story gallery — full photos, no forced cropping */
+.story-gallery{margin:26px 0 32px;padding:24px 14px 22px;border:1px solid #d9c8ff;border-radius:28px;background:linear-gradient(145deg,#fff 0%,#f3edff 100%);box-shadow:0 16px 42px #6335a818;position:relative;overflow:hidden}
+.story-gallery:before{content:"♡";position:absolute;right:13px;top:-24px;font-family:Georgia,serif;font-size:112px;color:#eee5ff;pointer-events:none}
 .gallery-heading{position:relative;z-index:1;margin:0 0 5px;color:#7042b5;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(28px,7vw,36px);line-height:1.15}
-.gallery-intro{position:relative;z-index:1;margin:0 auto 19px;color:#987eb8;font-size:12px;line-height:1.8}
-.photo-mosaic{display:grid;grid-template-columns:1fr 1fr;gap:11px;align-items:start;position:relative;z-index:1}
-.photo-tile{margin:0;padding:7px 7px 12px;background:#fff;border-radius:13px;box-shadow:0 8px 22px #51307820;transform:rotate(var(--tilt,0deg));transition:transform .25s,box-shadow .25s;overflow:hidden}
-.photo-tile:nth-child(1){grid-column:1 / -1;--tilt:-.5deg}
-.photo-tile:nth-child(2){--tilt:1.2deg}
-.photo-tile:nth-child(3){--tilt:-1deg}
-.photo-tile:nth-child(4){--tilt:1deg}
-.photo-tile:nth-child(5){--tilt:-1.2deg}
-.photo-tile:nth-child(6){--tilt:.8deg}
-.photo-tile img{display:block;width:100%;height:190px;object-fit:cover;border-radius:8px}
-.photo-tile:nth-child(1) img{height:220px;object-position:center 42%}
-.photo-tile:nth-child(2) img,.photo-tile:nth-child(3) img,.photo-tile:nth-child(4) img,.photo-tile:nth-child(5) img,.photo-tile:nth-child(6) img{height:210px}
-.photo-tile figcaption{padding:9px 3px 0;color:#8059ad;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:17px;line-height:1.15}
-.gallery-foot{margin:17px 0 0;color:#987eb8;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px}
-@media(hover:hover){.photo-tile:hover{transform:translateY(-4px) rotate(0deg) scale(1.015);box-shadow:0 14px 28px #51307830}}
-@media(max-width:380px){.story-gallery{padding:19px 11px}.photo-mosaic{gap:8px}.photo-tile img{height:165px}.photo-tile:nth-child(1) img{height:190px}.photo-tile:nth-child(n+2) img{height:175px}.photo-tile figcaption{font-size:15px}}
+.gallery-intro{position:relative;z-index:1;margin:0 auto 20px;color:#987eb8;font-size:12px;line-height:1.8}
+.photo-mosaic{display:flex;flex-direction:column;gap:17px;position:relative;z-index:1}
+.photo-tile{margin:0;padding:9px 9px 13px;background:#fff;border:1px solid #eee7fa;border-radius:17px;box-shadow:0 8px 24px #51307818;overflow:hidden}
+.photo-tile:nth-child(even){transform:rotate(.25deg)}
+.photo-tile:nth-child(odd){transform:rotate(-.25deg)}
+.photo-tile img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;object-position:center;border-radius:10px;background:#faf8ff}
+.photo-tile figcaption{padding:10px 4px 0;color:#8059ad;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:19px;line-height:1.2;text-align:center}
+.gallery-foot{margin:18px 0 0;color:#987eb8;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px}
+@media(hover:hover){.photo-tile{transition:transform .25s,box-shadow .25s}.photo-tile:hover{transform:translateY(-3px);box-shadow:0 14px 28px #51307828}}
+@media(max-width:380px){.story-gallery{padding:19px 10px}.photo-tile{padding:7px 7px 11px}.photo-tile figcaption{font-size:17px}}
 
 </style>
 </head>
 <body>
 
-<audio id="backgroundMusic" src="whatsapp-audio.mp3" preload="auto" loop></audio>
+<audio id="backgroundMusic" src="background-music.mp3" preload="auto" loop></audio>
 <button class="music-toggle" id="musicToggle" type="button" aria-label="Play background music">♫ Music: Off</button>
 
 <div class="intro" id="intro">
   <div class="intro-box">
     <span class="intro-heart">💝</span>
     <div class="section-label">A little surprise, made with love</div>
-    <h1 class="intro-title">Hey, My LOVE...</h1>
+    <h1 class="intro-title">Hey, My Dinuli...</h1>
     <p class="intro-copy">I made something special just for you.<br>There are little surprises waiting inside. 🥹</p>
     <button class="primary open-gift" id="openGift">Open Your Gift 💗</button>
     <p class="photo-caption" style="margin:17px 0 0">Made with all my love, just for you ♡</p>
@@ -128,15 +122,14 @@ button:disabled{opacity:.35;cursor:not-allowed}
   <section class="story-gallery" aria-label="Our favourite memories">
     <div class="section-label">A LITTLE COLLECTION OF US ✨</div>
     <h2 class="gallery-heading">Our Little Universe</h2>
-    <p class="gallery-intro">Six little moments, a million feelings, and memories I want to keep forever.</p>
+    <p class="gallery-intro">Little moments, a million feelings, and memories I want to keep forever.</p>
     <div class="photo-mosaic">
-      <figure class="photo-tile"><img src="whatsapp-imaged.jpg" alt="A happy moment together"><figcaption>Where every smile feels like home ♡</figcaption></figure>
-      
-      <figure class="photo-tile"><img src="memory-02.jpg" alt="A lovely memory together"><figcaption>With my favourite person</figcaption></figure>
+      <figure class="photo-tile"><img src="memory-00.jpg" alt="A close-up selfie together"><figcaption>My favourite place is right next to you ♡</figcaption></figure>
+      <figure class="photo-tile"><img src="memory-01.jpg" alt="A happy moment together"><figcaption>Where every smile feels like home ♡</figcaption></figure>
+      <figure class="photo-tile"><img src="memory-02.jpg" alt="A lovely memory together"><figcaption>My favourite kind of company</figcaption></figure>
       <figure class="photo-tile"><img src="memory-03.jpg" alt="A special moment together"><figcaption>Little moments, big love</figcaption></figure>
       <figure class="photo-tile"><img src="memory-04.jpg" alt="A sweet memory together"><figcaption>Laughing is better with you</figcaption></figure>
-      <figure class="photo-tile"><img src="memory-05.jpg" alt="A treasured memory together"><figcaption>Just us, just right</figcaption></figure>
-      
+      <figure class="photo-tile"><img src="memory-06.jpg" alt="A beautiful memory together"><figcaption>One more memory for forever</figcaption></figure>
     </div>
     <p class="gallery-foot">And my favourite chapter is still the one we're writing… ❤️</p>
   </section>
